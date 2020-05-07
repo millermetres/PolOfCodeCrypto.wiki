@@ -11,7 +11,7 @@ The goal of our Politics of Code 2020's CryptoParty is to inform students and ed
 2. Privacy Deep Dive 
 * Zoom
 * Adsense
-* Learning Analytics: NYU Classes etc 
+* Learning Analytics: NYU Classes, Blackboard, etc 
 
 3. How to stay safe
 * Privacy, risks, why are we doing this
