@@ -8,12 +8,12 @@ The goal of our Politics of Code 2020's CryptoParty is to inform students and ed
 
 1. Introduction
 
-2. Privacy Deep Dive 
+2. [Privacy Deep Dive](https://theuselessweb.com/) 
 * Zoom
 * Adsense
 * Learning Analytics: NYU Classes, Blackboard, etc 
 
-3. How to stay safe
+3. [Keeping Your Data Safe](https://theuselessweb.com/)
 * Privacy, risks, why are we doing this
 * General tips to stay safe while working from home
 * Picking the tools that best meet your needs
