@@ -19,6 +19,5 @@ CryptoParty is a decentralized movement with events happening all over the world
 * Picking the tools that best meet your needs
 
 
-[Introduction - Group 1]
-
+# Introduction: [Group 1]
 
