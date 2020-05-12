@@ -1,12 +1,11 @@
 # Correcting VPN Misinformation
 
 **Page Disclaimer:**  
-**Beware of VPN articles! We do not guarantee that those are without purposes other than promoting privacy!**  
+**Beware of VPN articles! Those may have purposes other than promoting privacy!**  
 **Do not install nor purchase a VPN without a thorough research process!**  
-**This page focuses on debunking misinformation, and therefore is cynical**  
+**This page focuses on debunking misinformation, and therefore is cynical to VPNs.**  
 
-Using a VPN means that you trust the VPN provider with all your Internet connections going through their computers.  
-Generally, because you have many VPN providers to choose from (as oppose to your limited number of local Internet Service Providers), it serves their interest to protect user privacy or at least pretend they care so they attract more customers.
+Using a VPN means that you trust the VPN provider with all your Internet connections going through their computers. Generally, because you have many VPN providers to choose from (as oppose to your limited number of local Internet Service Providers), it serves their interest to protect user privacy or at least pretend they care so they attract more customers.
 
 ## Is VPN legal in UAE?
 
@@ -64,7 +63,7 @@ To access the sources of the above claims, visit *Sources and further resources*
 
 1. Access private(meaning *internal*, nothing more) networks such as school and workplace networks.
     - [NYU VPN service page on NYUAD Student Portal](https://students.nyuad.nyu.edu/services/technology-and-support/remote-connectivity-vpn/)
-2. Encrypt communications when using outdated webpages & apps that do not use HTTPS protocol in public Wi-Fi.
+2. Encrypt communications when using outdated webpages & apps that don't use HTTPS protocol.
     - HTTPS is still required to prevent VPN providers from reading your communication.
 3. Bypass geolocked content such as YouTube and Netflix videos.
 4. Circumvent ISP-level web blocking, such as VoIP and censored websites.
@@ -77,13 +76,13 @@ To access the sources of the above claims, visit *Sources and further resources*
 ## Should I use a VPN?
 
 It depends. Resources are provided below to help you judge.  
-Try to understand what VPN services can and cannot do. If a VPN truely satisfies your need, you should use a VPN.  
-Note that many of the below articles may be cynical toward VPN services due to inflated claims of VPN market.
+Try to understand what VPN services can and cannot do.  
+If a VPN truely satisfies your need, you should use a VPN.  
 
 ## Sources and further resources
 
-**Beware of Advertisements.**
-
+**Beware of Advertisements.**  
+**Many of the below articles may be cynical toward VPN services due to inflated claims of VPN market.**
 - [VPNs are Lying About Logs](https://restoreprivacy.com/vpn-logs-lies/) Beware of ads.
 - [“No Logs” IPVanish Embroiled in Logging Scandal](https://restoreprivacy.com/ipvanish-provides-logs-to-authorities/) Beware of ads.
 - [Don't use VPN services.](https://gist.github.com/joepie91/5a9909939e6ce7d09e29)
