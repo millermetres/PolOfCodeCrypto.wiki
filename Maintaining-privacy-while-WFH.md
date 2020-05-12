@@ -4,7 +4,7 @@ As you might’ve experienced already, the ongoing COVID-19 outbreak has pushed 
 
 In this quick guide we will explore how to protect our online security. 
 
-1. Passwords: 
+1. **Passwords**
 
 According to the 2017 Data Breach investigations report, 81 percent of all data breaches were caused by compromised, weak, or reused passwords. Reusing passwords makes you, and your network, more vulnerable to data breaches and other security threats. 
 
@@ -13,7 +13,7 @@ We recommend doing three things:
 * Visit haveibeenpwned.com
 Have I been pwned is an excellent resource to first understand how wide-scale data breaches have compromised your data security. Have I been pwned searches through breached passwords and usernames databases to see if your accounts have been compromised. If you find that any of your existing accounts share passwords with breached accounts, you should definitely change your passwords. 
 
-* Next, we recommend installing a password management tool 
+* Next, we recommend installing a password management tool
  For Apple users, we recommend Keychain Access. I personally use Keychain because it is a free and native tool to save all of my separate passwords, and also generate secure passwords. 
 Other solutions like LastPass, 1Password, and Dashlane have paid versions that similarly all help to store credentials, and also help create secure passwords. 
 
@@ -21,7 +21,7 @@ Other solutions like LastPass, 1Password, and Dashlane have paid versions that s
 We recommend deleting online accounts for services and websites, you no longer use. Not only will this help clear the steady flow of daily newsletters and promotions, it will also prevent you from having your security compromised during a wide-scale data breach. 
 If you have a hard time finding all of your inactive accounts. Go to your email and search for phrases like “Welcome” or “Sign-Up” to find the accounts. Then reset passwords if needed. Once you log into these accounts, find a way to delete your data, message history, payment details, and other linked accounts. Then delete the entire account. If you aren’t able to find the account deletion option, you can email the website’s support email address.  
 
-2. Two Step Verification
+2. **Two Step Verification**
 
 A strong and unique password is a great first step. But it is not enough, you’ll need two-step verification. Many web services and organizations, like NYU, require their users to use two step verification or multi factor authentication. 
 
@@ -33,7 +33,7 @@ Popular sites like: Amazon, Google, Facebook, Dropbox, Discord, Snapchat, Twitte
 
 Software tokens generate authentication codes after a password is successfully entered, to add a second layer of protection. This will prevent someone with your password from breaching your account. 
 
-3. Use a VPN
+3. **Use a VPN**
 
 We recommend using a VPN to not only protect your internet connection on a shared network, but also protect your location and search data. A VPN, or virtual private network, tunnels your internet traffic to a server in a location of your choice, to obfuscate not only your location, but your digital identify. This can protect you from third party trackers
 
@@ -43,11 +43,11 @@ If your organization does provide you with a VPN service, or you would prefer to
 We recommend before purchasing or subscribing to your own VPN service that you consult: thatoneprivacysite.net. This site provides a great side-by-side comparison of many popular VPN services. 
 
 
-4. Firewalls
+4. **Firewalls**
 
 Firewalls help to secure incoming and outgoing internet traffic. They can help prevent unauthorized network traffic. Which could prevent others from connecting to your local network services. Most devices include their own built in Firewalls, so it’s best to consult Control Panel or System Preferences, and double-check your Firewall settings and make sure it’s on! 
 
-5. Anti-virus software
+5. **Anti-virus software**
 
 Although Firewalls are great at preventing unauthorized threats, some malware will inevitably get in. So it’s best to have an anti-virus protector to detect and remove malware from breaching your security. Although, a majority of the malware on the Internet is written to breach PC-Windows computers, it is still important for Mac users to install anti-virus protectors. 
 
@@ -55,7 +55,7 @@ https://www.tomsguide.com/best-picks/best-mac-antivirus
 https://www.pcmag.com/picks/the-best-antivirus-protection
 
 
-6. Secure your home internet
+6. **Secure your home internet**
 
 Most Internet users set up their router, plug them in, and never touch them again. But, we strongly recommend that you take the extra step now, it reset your router’s password. Secondly, we hope that you take the time to regular update your router’s firmware to patch inevitable security vulnerabilities. Lastly, if possible try to set your router’s encryption level to WPA2 or WPA3 to add another layer of protection onto your incoming and outgoing traffic. 
 
@@ -64,11 +64,11 @@ Fixing your encryption level will protect your network from brute force attacks,
 Here’s a detail tutorial on strengthening your home network’s security: https://www.comparitech.com/blog/information-security/securing-your-wireless-router-and-your-wifi-network/
 
 
-7. Update, update, update
+7. **Update, update, update**
 
 We recommend that you stay up to date on all device software updates. Software updates often provide security patches, and bug fixes that will make your device more security, and fix some persisting software glitches. Most mobile devices provide users the option to install updates overnight, so take advantage of these opportunities to protect your data from security vulnerabilities. 
 
-8. Backups 
+8. **Backups** 
 Malware and cyberattacks can be a main cause of data loss. Backing up your data could be seen in multiple formats such as cloud backups and local backups. The following table presents the pros and cons of each. 
 
 Cloud Backups:
@@ -87,37 +87,37 @@ Local Backups:
 | Speed:   Speed is not restricted by connectivity and therefore, is faster than cloud storage                                                                                      | Flexibility and accessibility:   Data can only be accessed from the physical storage device and would be lost if this file corrupts |   |   |   |
 | Control:   Users can have direct access to the data and where (physically) the data is stored and hence could control who accesses this data                                      |                                                                                                                                     |   |   |   |
 
-9. Remote Desktop Tools
+9. **Remote Desktop Tools**
 
 The Remote Desktop Protocol (RDP) provides the user with a remote graphic user interface display and input capabilities over a network of applications running on a server. In other words, it provides an interface to connect computers over a network connection. 
 RDP encompasses the following features: 
-Encryption
-Bandwidth reduction features
-Roaming disconnect
-Clipboard mapping
-Print redirection
-Virtual channels
-Remote control
-Network load balancing
+* Encryption
+* Bandwidth reduction features
+* Roaming disconnect
+* Clipboard mapping
+* Print redirection
+* Virtual channels
+* Remote control
+* Network load balancing
 
 For more information about these features, refer to this page. 
 Due to the nature of these features, many companies have their employees using RDP as it seems to be a safe and effective way to work remotely. However, a recent Check Point study discovered 25 security vulnerabilities in the most common RDP’s used. Therefore, one needs to be careful and particular with the kind of RDP they are using. This article lists the top RDP recommendations. 
 
-10. Dealing with phishing emails and sites
+10. **Dealing with phishing emails and sites**
 
 While this might be an obvious one, it is important to realize the danger and consequences of phishing emails and sites to your digital privacy. Phishing is one of the easiest ways for hackers to carry out cyber attacks. It is estimated that around 1.4 million phishing websites are created every month. Phishing emails, voicemails and text are used to “phish” personal information out of the user and use that to obtain your data. This issue has become particularly relevant with the rise in the number of people working remotely and using online platforms for both professional and personal reasons. Phishing could be; Social media phishing, SMS and mobile phishing and Cryptocurrency phishing. 
 In order to spot phishing, these are some signs you should look for:  
-Poor spelling and grammar
-Shortened or odd URLs in phishing emails
-Mismatched sender address and domain name 
-Lack of an “about” page in the URL attached 
+* Poor spelling and grammar
+* Shortened or odd URLs in phishing emails
+* Mismatched sender address and domain name 
+* Lack of an “about” page in the URL attached 
 In order to prevent phishing, users need to be trained on spotting these emails or texts, not to press on the URLs attached but to hover over them and to contact the sender if the emails or texts seem too suspicious. Additionally, disabling macros from being run on computers in a certain network could be helpful for preventing attacks. 
 
-11. Work-from-home scams
+11. **Work-from-home scams**
 
 Continuing the discussion from phishing emails and texts, there has been a rise in work from home scams and schemes that ask for personal information or upfront payments, particularly in the realm of freelance work. In order to prevent and minimize those schemes, use reputable sites, preferably ones that offer protection to both clients and freelancers. Also, do not share personal information or work with anyone who requests an upfront fee.
 
-12. Encrypted communications  
+12. **Encrypted communications**  
 
 It is also important to practice secure communication; one in which confidential or sensitive data could be securely passed from one user to another. While some platforms have an end to end encryption option for users, many other common communication platforms do not offer that option. Therefore, it is important to analyze which messaging services to use when communicating. The following is a list of the top encrypted messaging services: 
 * Signal Private Messenger
@@ -132,7 +132,7 @@ It is also important to practice secure communication; one in which confidential
 
 Additionally, encrypting your email is also an option. There are two types of email encryption: S/MIME and PGP/MIME. S/MIME is built into most OSX and iOS devices and relies on the bases of asymmetric cryptography to protect your emails. With that, a centralized authority, such as Apple and Outlook, maintains the encryption algorithm and key. On the other hand, PGP/MIME relies on a decentralized trust model that allows the user to choose how to encrypt and how well encrypted the messages received must be. This article provides detailed information on email encryption and how to best protect data communicated over email. 
 
-13. Secure your device
+13. **Secure your device**
 
 An obvious yet crucial one. If you are sharing a workspace or you do not want anyone to have access to your data, it is important to keep your device and your data secure. Therefore, having a strong password is the first essential step in achieving this level of security. A research study conducted by Shred-It reported that 25% of workers leave their computers unlocked and unattended. This is particularly a problem since work computers have sensitive information. Additional measures are also recommended such as setting up an automatic lock if left for a certain period of time, restricting or locking certain applications on the device and installing an additional full disk encryption tool. 
 
