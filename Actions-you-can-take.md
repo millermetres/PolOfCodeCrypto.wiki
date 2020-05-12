@@ -1,4 +1,4 @@
-# Actions You Can Take to Improve Your Privacy & Security
+## Actions You Can Take to Improve Your Privacy & Security
 
 **For all contents, judge yourself!**
 
@@ -57,7 +57,7 @@
 
 ### I want to protect my web browsing
 
-#### Below are [Firefox](https://www.mozilla.org/en-US/firefox/new/) Extensions
+#### [Firefox](https://www.mozilla.org/en-US/firefox/new/) is a recommended browser. Below are Firefox Extensions.
 
 - [uBlock Origin](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/) - block advertisements, trackers, and so on.
 - [Privacy Badger](https://addons.mozilla.org/en-US/firefox/addon/privacy-badger17/) - self-improving tracker blocker
