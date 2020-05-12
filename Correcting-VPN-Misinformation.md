@@ -31,7 +31,7 @@ Using VPN is legal unless the purpose of using a VPN is "committing a crime" or 
 
 The below issues are identified by [CSIRO study](https://www.icir.org/vern/papers/vpn-apps-imc16.pdf)
 
-1. Third-party user tracking and access to sensitive An-droid permissions
+1. Third-party user tracking and access to sensitive Android permissions
 2. Malware presence
 3. Traffic interception modes
 4. (Lack of) Encryption and traffic leaks
