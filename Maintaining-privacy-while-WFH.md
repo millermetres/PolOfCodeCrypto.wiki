@@ -72,20 +72,20 @@ We recommend that you stay up to date on all device software updates. Software u
 Malware and cyberattacks can be a main cause of data loss. Backing up your data could be seen in multiple formats such as cloud backups and local backups. The following table presents the pros and cons of each. 
 
 Cloud Backups:
-| Advantages                                                                                                                              | Disadvantages                                                                                                          |   |   |   |
-|-----------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------|---|---|---|
-| Cost Effectiveness:    You just pay the monthly fee to store the data. You do not have to maintain any hardware or software for storage | Speed:   Could take a long time to backup large amounts of data as it would depend on the bandwidth and internet speed |   |   |   |
-| Accessible:   Since cloud platforms run on the internet, you can access them from any device at anytime                                 | Control:   Considering highly sensitive data, not having control over the data storage process might be an issue       |   |   |   |
-| Flexible:    Cloud storage are scalable and allow you to add storage on demand                                                          |                                                                                                                        |   |   |   |
-| Recovery:   You can still recover data in the event of a physical catastrophe                                                           |                                                                                                                        |   |   |   |
+| Advantages                                                                                                                              | Disadvantages                                                                                                          | 
+|-----------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------|
+| Cost Effectiveness:    You just pay the monthly fee to store the data. You do not have to maintain any hardware or software for storage | Speed:   Could take a long time to backup large amounts of data as it would depend on the bandwidth and internet speed | 
+| Accessible:   Since cloud platforms run on the internet, you can access them from any device at anytime                                 | Control:   Considering highly sensitive data, not having control over the data storage process might be an issue       |
+| Flexible:    Cloud storage are scalable and allow you to add storage on demand                                                          |                                                                                                                        |
+| Recovery:   You can still recover data in the event of a physical catastrophe                                                           |                                                                                                                        |
 
 
 Local Backups: 
-| Advantages                                                                                                                                                                        | Disadvantages                                                                                                                       |   |   |   |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|---|---|---|
-| Security:    The backed up data is considered to be under the user’s network since it exists in external hard drives. When disconnected, the data is safe from any cyber attacks. | Cost:   Local backup is more expensive and requires the user to be responsible for the maintenance, upgrades and consumption        |   |   |   |
-| Speed:   Speed is not restricted by connectivity and therefore, is faster than cloud storage                                                                                      | Flexibility and accessibility:   Data can only be accessed from the physical storage device and would be lost if this file corrupts |   |   |   |
-| Control:   Users can have direct access to the data and where (physically) the data is stored and hence could control who accesses this data                                      |                                                                                                                                     |   |   |   |
+| Advantages                                                                                                                                                                        | Disadvantages                                                                                                                       |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|
+| Security:    The backed up data is considered to be under the user’s network since it exists in external hard drives. When disconnected, the data is safe from any cyber attacks. | Cost:   Local backup is more expensive and requires the user to be responsible for the maintenance, upgrades and consumption        |
+| Speed:   Speed is not restricted by connectivity and therefore, is faster than cloud storage                                                                                      | Flexibility and accessibility:   Data can only be accessed from the physical storage device and would be lost if this file corrupts |
+| Control:   Users can have direct access to the data and where (physically) the data is stored and hence could control who accesses this data                                      |                                                                                                                                     |
 
 9. **Remote Desktop Tools**
 
@@ -100,8 +100,8 @@ RDP encompasses the following features:
 * Remote control
 * Network load balancing
 
-For more information about these features, refer to this page. 
-Due to the nature of these features, many companies have their employees using RDP as it seems to be a safe and effective way to work remotely. However, a recent Check Point study discovered 25 security vulnerabilities in the most common RDP’s used. Therefore, one needs to be careful and particular with the kind of RDP they are using. This article lists the top RDP recommendations. 
+For more information about these features, refer to [this](https://docs.microsoft.com/en-us/windows/win32/termserv/remote-desktop-protocol) page. 
+Due to the nature of these features, many companies have their employees using RDP as it seems to be a safe and effective way to work remotely. However, a recent Check Point study discovered 25 security vulnerabilities in the most common RDP’s used. Therefore, one needs to be careful and particular with the kind of RDP they are using. [This](https://www.comparitech.com/net-admin/free-remote-desktop-tools/) article lists the top RDP recommendations.
 
 10. **Dealing with phishing emails and sites**
 
@@ -130,7 +130,7 @@ It is also important to practice secure communication; one in which confidential
 * WhatsApp
 * Dust
 
-Additionally, encrypting your email is also an option. There are two types of email encryption: S/MIME and PGP/MIME. S/MIME is built into most OSX and iOS devices and relies on the bases of asymmetric cryptography to protect your emails. With that, a centralized authority, such as Apple and Outlook, maintains the encryption algorithm and key. On the other hand, PGP/MIME relies on a decentralized trust model that allows the user to choose how to encrypt and how well encrypted the messages received must be. This article provides detailed information on email encryption and how to best protect data communicated over email. 
+Additionally, encrypting your email is also an option. There are two types of email encryption: S/MIME and PGP/MIME. S/MIME is built into most OSX and iOS devices and relies on the bases of asymmetric cryptography to protect your emails. With that, a centralized authority, such as Apple and Outlook, maintains the encryption algorithm and key. On the other hand, PGP/MIME relies on a decentralized trust model that allows the user to choose how to encrypt and how well encrypted the messages received must be. [This](https://www.comparitech.com/blog/vpn-privacy/how-to-encrypt-email/) article provides detailed information on email encryption and how to best protect data communicated over email. 
 
 13. **Secure your device**
 
