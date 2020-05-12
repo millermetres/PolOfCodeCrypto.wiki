@@ -191,7 +191,7 @@ You can use a VPN to:
 * Protect yourself from being logged while torrenting.
 * They are still very useful for protecting yourself while working at a coffee shop, or using a public network.
 
-Just like the previous section, here is a table that takes a very comprehensive look at the different VPN services available online. You can filter it out by VPN so you can directly compare the services you might consider.
+Just like the previous section, [here](https://thatoneprivacysite.net/) is a table that takes a very comprehensive look at the different VPN services available online. You can filter it out by VPN so you can directly compare the services you might consider.
 
 
 
