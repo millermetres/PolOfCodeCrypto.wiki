@@ -1,5 +1,3 @@
-# Correcting VPN Misinformation
-
 **Page Disclaimer:**  
 **Beware of VPN articles! Those may have purposes other than promoting privacy!**  
 **Do not install nor purchase a VPN without a thorough research process!**  
