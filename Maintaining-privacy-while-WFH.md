@@ -15,12 +15,10 @@ Have I been pwned is an excellent resource to first understand how wide-scale da
 
 * Next, we recommend installing a password management tool 
  For Apple users, we recommend Keychain Access. I personally use Keychain because it is a free and native tool to save all of my separate passwords, and also generate secure passwords. 
+Other solutions like LastPass, 1Password, and Dashlane have paid versions that similarly all help to store credentials, and also help create secure passwords. 
 
-* Other solutions like LastPass, 1Password, and Dashlane have paid versions that similarly all help to store credentials, and also help create secure passwords. 
-
-* iii. Delete inactive accounts
+* Delete inactive accounts
 We recommend deleting online accounts for services and websites, you no longer use. Not only will this help clear the steady flow of daily newsletters and promotions, it will also prevent you from having your security compromised during a wide-scale data breach. 
-
 If you have a hard time finding all of your inactive accounts. Go to your email and search for phrases like “Welcome” or “Sign-Up” to find the accounts. Then reset passwords if needed. Once you log into these accounts, find a way to delete your data, message history, payment details, and other linked accounts. Then delete the entire account. If you aren’t able to find the account deletion option, you can email the website’s support email address.  
 
 2. Two Step Verification
