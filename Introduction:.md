@@ -1,4 +1,3 @@
-# Introduction: [Group 1]
 
 ## **In 2020,**
 * about 1.7 megabytes of new information for every person in the world is created in every second. 
