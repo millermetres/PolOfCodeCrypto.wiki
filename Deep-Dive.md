@@ -1,6 +1,6 @@
 **Which Companies are Collecting Our Data, and How?**
 
-Data privacy affects everyone who uses some form of technology. Particularly since the COVID-19 outbreak, most people have been put in a situation where they have to stay at home. This has led people to stay online more than ever; students take classes online and companies are implementing work from home policies. During this quarantine period, as an unprecedented number of people become users of online platforms, data privacy issues should be highlighted.
+Data privacy affects everyone who uses some form of technology. Particularly since the COVID-19 outbreak, most people have been put in a situation where they have to stay at home. This has led people to go online more than ever. For example, many students now take classes online and companies are implementing work from home policies. During this quarantine period, as an unprecedented number of people become users of online platforms, data privacy issues should be highlighted.
 
 Here are some real-world examples of data collection by companies that make products you might use.
 
