@@ -1,0 +1,52 @@
+# Introduction: [Group 1]
+
+## **In 2020,**
+* about 1.7 megabytes of new information for every person in the world is created in every second. 
+* we perform 40,000 queries every second (Google only)
+* our accumulated digital world of data is around 44 zettabytes or 44 trillion gigabytes
+
+“Big Data Development Driven by Your Smartphone.” 2018. Sparkbit. June 27, 2018. https://www.sparkbit.pl/big-data-development-driven-smartphone/.
+
+## What is privacy? 
+* In simple terms, privacy refers to, “a state in which one is not observed or disturbed by other people”.
+
+* Privacy is a human right:
+A right to privacy is explicitly stated under Article 12 [of the 1948 Universal Declaration of Human Rights](https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights)
+
+           “No one shall be subjected to arbitrary interference with his 
+            privacy, family, home or correspondence, nor to attacks upon 
+            his honor and reputation. Everyone has the right to the 
+            protection of the law against such interference or attacks.”
+
+
+## Why should you care about privacy if the following are compromised:
+* Monetary transactions (sensitive bank account information) -> you may lose your money or your identity may be used to make purchases/ get loans on your behalf
+* Personal photos and videos, personal messages  -> may become public and affect your career prospects, your relationships etc.
+* Communication with your health provider, psychologist, etc. -> may be held against you by insurance providers
+* Your online search and browsing history -> may be taken out of context to show you in bad light
+
+And many other reasons…
+
+You may say: “But I have nothing to hide!” Our answer is “You do and you should!”
+1. https://www.techrepublic.com/blog/it-security/why-nothing-to-hide-misrepresents-online-privacy/
+1. https://www.washingtonexaminer.com/tim-carney-even-law-abiding-people-should-oppose-surveillance
+1. https://www.chronicle.com/article/Why-Privacy-Matters-Even-if/127461/
+
+
+## Scenarios where our privacy is compromised:
+1. A grocery store has offered you a free loyalty card that will save you money on your purchases. In exchange, the store will keep track of your shopping habits and sell this data to third parties.
+2. A new technology company has created an inexpensive thermostat sensor for your house that would learn about your temperature zone and movements around the house and potentially save you on your energy bill. It is programmable remotely in return for sharing data about some of the basic activities that take place in your house like when people are there and when they move from room to room.
+3. Several co-workers of yours have recently had personal belongings stolen from your workplace, and the company is planning to install high-resolution security cameras that use facial recognition technology to help identify the thieves and make the workplace more secure. The footage would stay on file as long as the company wishes to retain it, and could be used to track various measures of employee attendance and performance.
+
+Source https://www.pewresearch.org/internet/interactives/privacy-scenarios/ 
+
+
+
+
+
+
+
+
+
+
+
