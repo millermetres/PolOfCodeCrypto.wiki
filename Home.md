@@ -19,7 +19,7 @@ The goal of our Politics of Code 2020's CryptoParty is to inform students and ed
 * Picking the tools that best meet your needs
 
 
-# Introduction: [Group 1]
+# Introduction:
 
 ## **In 2020,**
 * about 1.7 megabytes of new information for every person in the world is created in every second. 
