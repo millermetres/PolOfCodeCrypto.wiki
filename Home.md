@@ -8,7 +8,7 @@ The goal of our Politics of Code 2020's CryptoParty is to inform students and ed
 
 1. Introduction
 
-2. ["I Have Nothing to Hide](https://github.com/millermetres/PolOfCodeCrypto/wiki/%22I-have-nothing-to-hide%22)
+2. ["I Have Nothing to Hide"](https://github.com/millermetres/PolOfCodeCrypto/wiki/%22I-have-nothing-to-hide%22)
 
 3. [Actions You can Take](https://github.com/millermetres/PolOfCodeCrypto/wiki/Actions-you-can-take)
 
