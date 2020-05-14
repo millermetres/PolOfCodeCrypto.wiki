@@ -17,7 +17,7 @@ The goal of our Politics of Code 2020's CryptoParty is to inform students and ed
 5. [Privacy Deep Dive](https://github.com/millermetres/PolOfCodeCrypto/wiki/Deep-Dive) 
 * Zoom
 * Google
-* Learning Analytics: NYU Classes, Blackboard, etc 
+* Learning Analytics: NYU Classes
 
 6. [Maintaining your Privacy while Working from Home](https://github.com/millermetres/PolOfCodeCrypto/wiki/Maintaining-privacy-while-WFH)
 * Privacy, risks, why are we doing this
