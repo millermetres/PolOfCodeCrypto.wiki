@@ -19,7 +19,7 @@ The goal of our Politics of Code 2020's CryptoParty is to inform students and ed
 * Google
 * Learning Analytics: NYU Classes, Blackboard, etc 
 
-6. [Keeping Your Data Safe](https://github.com/millermetres/PolOfCodeCrypto/wiki/Maintaining-privacy-while-WFH)
+6. [Maintaining your Privacy while Working from Home](https://github.com/millermetres/PolOfCodeCrypto/wiki/Maintaining-privacy-while-WFH)
 * Privacy, risks, why are we doing this
 * General tips to stay safe while working from home
 * Picking the tools that best meet your needs
