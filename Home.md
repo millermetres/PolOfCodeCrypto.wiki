@@ -8,12 +8,18 @@ The goal of our Politics of Code 2020's CryptoParty is to inform students and ed
 
 1. Introduction
 
-2. [Privacy Deep Dive](https://theuselessweb.com/) 
+2. ["I Have Nothing to Hide](https://github.com/millermetres/PolOfCodeCrypto/wiki/%22I-have-nothing-to-hide%22)
+
+3. [Actions You can Take](https://github.com/millermetres/PolOfCodeCrypto/wiki/Actions-you-can-take)
+
+4. [Correcting VPN Misinformation](https://github.com/millermetres/PolOfCodeCrypto/wiki/Correcting-VPN-Misinformation)
+
+5. [Privacy Deep Dive](https://github.com/millermetres/PolOfCodeCrypto/wiki/Deep-Dive) 
 * Zoom
 * Google
 * Learning Analytics: NYU Classes, Blackboard, etc 
 
-3. [Keeping Your Data Safe](https://theuselessweb.com/)
+6. [Keeping Your Data Safe](https://github.com/millermetres/PolOfCodeCrypto/wiki/Maintaining-privacy-while-WFH)
 * Privacy, risks, why are we doing this
 * General tips to stay safe while working from home
 * Picking the tools that best meet your needs
