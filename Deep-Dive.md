@@ -55,7 +55,7 @@ Google provides the ReCAPTCHA tool to developers free of charge. Google estimate
 For people concerned about their digital fingerprint, this may be a cause for concern. Even if a user were to deliberately avoid other Google services for data privacy reasons, it is often impossible to avoid ReCAPTCHAs since many websites use them to verify incoming traffic. 
 
 ### What can I do to protect my privacy?
-Google provides the option for users to exercise some degree of control over how their data is used. A good place to start is the [adssettings.google.com](adssettings.google.com) page. On this page, users can see the different categories of interest that Google has associated with their account. Users also have the option to turn off some of these specific categories, or simply turn off personalized advertising altogether.
+Google provides the option for users to exercise some degree of control over how their data is collected and used. A good place to start is the [adssettings.google.com](adssettings.google.com) page. On this page, users can see the different categories of interest that Google has associated with their account. Users also have the option to turn off some of these specific categories, or simply turn off personalized advertising altogether.
 
 In addition, going to [takeout.google.com](takeout.google.com) allows users to export a copy of the data Google has tracked on them. These include calendar data, Chrome bookmarks and browsing history, and other data from practically every service Google provides to users.
 
