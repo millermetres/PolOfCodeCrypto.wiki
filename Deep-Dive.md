@@ -59,3 +59,17 @@ Google provides the option for users to exercise some degree of control over how
 
 In addition, going to [takeout.google.com](takeout.google.com) allows users to export a copy of the data Google has tracked on them. These include calendar data, Chrome bookmarks and browsing history, and other data from practically every service Google provides to users.
 
+# NYUClasses
+NYU Classes, New York University's Learning Management Sysyem (LMS), came under fire within the NYU Abu Dhabi community in February this year due to data privacy issues surrounding activity tracking. 
+
+Len Peters, the CIO of NYU, stated in a [CIO Applications article](https://education.cioapplications.com/cioviewpoint/the-new-learning-analytics-driving-individualized-learning-outcomes-nid-4948.html) that NYUClasses conducts "clickstream, network and text analysis of how, when, and how often students access and interact with study materials" and provides this information to professors in an analytics dashboard. This essentially means that professors are able to track students' behavior on the NYU Classes site, including accessing links, files, and readings.
+
+Peters further states that NYU Classes provides professors with "an interactive dashboard showing what each student is reading, watching or working on at what time and in what order". This implies that NYU Classes collects data in a non-aggregated and non-anonymous manner, which could be a cause for concern among students interested in minimizing their digital identities.
+
+The main source of controversy earlier this year was a reported lack of transparency regarding this policy. Very few students were aware of this policy prior to the discussion in February. This could constitute a potential data privacy violation, because students were unable to give informed consent about their data being collected.
+
+The [NYU Classes Terms of Use](https://nyu.service-now.com/servicelink/kb_search.do?id=KB0011509) states that "anyone in the NYU community utilizing NYU Classes acknowledges that NYU has the authority to monitor, use, or disclose their data under appropriate circumstances". While this is at least some indication that NYU attempted to communicate its use of data in learning analytics to students, NYUAD students' reactions to the policy in February suggest that this clause was far from sufficient to inform students about how their data is being used.
+
+In the CIO Applications article, Peters also stated, "As the data [collected on NYU Classes] becomes more voluminous, we will start to consider how we can apply AI capabilities to the dataset to enable faculty and advisors to see and predict patterns in learning". The use of AI in learning analytics raises various questions. Peters is not clear about how exactly NYU plans to use AI to improve pedagogy, or how much weight AI could have in decisions professors make regarding grades or syllabus changes. 
+
+As NYU continues into remote learning, more and more students will rely on NYU Classes to receive announcements and materials from their professors. Moving forward, data privacy should be a top priority for the team behind NYU Classes. In particular, clearer communication is required with students so that students know their rights, know how their data is being used, and are able to opt-out of collection.
