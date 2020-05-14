@@ -11,8 +11,14 @@ The goal of our Politics of Code 2020's CryptoParty is to inform students and ed
 2. ["I Have Nothing to Hide"](https://github.com/millermetres/PolOfCodeCrypto/wiki/%22I-have-nothing-to-hide%22)
 
 3. [Actions You can Take](https://github.com/millermetres/PolOfCodeCrypto/wiki/Actions-you-can-take)
+* Beginner, Intermediate, Advanced Actions
+* Product and Service Recommendations
+* Further resources
 
 4. [Correcting VPN Misinformation](https://github.com/millermetres/PolOfCodeCrypto/wiki/Correcting-VPN-Misinformation)
+* Legality of VPNs
+* What a VPN Can Do
+* Should I use VPNs?
 
 5. [Privacy Deep Dive](https://github.com/millermetres/PolOfCodeCrypto/wiki/Deep-Dive) 
 * Zoom
